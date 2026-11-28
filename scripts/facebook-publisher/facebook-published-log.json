@@ -4501,6 +4501,27 @@
       "duration": "1د 4ث",
       "size": 23064620,
       "publishedAt": "2026-11-28T15:26:41.829Z"
+    },
+    {
+      "topicId": "trend-digital-copyright",
+      "title": "حق المؤلف على المحتوى الرقمي: حماية المدونين وصناع المحتوى",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#الملكية الفكرية",
+        "#حق المؤلف",
+        "#المحتوى الرقمي"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-digital-copyright.mp4",
+      "videoId": "1820967362518239",
+      "permalink": "https://www.facebook.com/reel/1820967362518239",
+      "source": "trending-topics.json",
+      "duration": "1د 4ث",
+      "size": 18697291,
+      "publishedAt": "2026-11-28T23:39:46.220Z"
     }
   ]
 }
