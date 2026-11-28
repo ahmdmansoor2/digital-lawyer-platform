@@ -4480,6 +4480,27 @@
       "duration": "50ث",
       "size": 12607844,
       "publishedAt": "2026-11-28T01:23:46.302Z"
+    },
+    {
+      "topicId": "trend-bankruptcy-judicial-settlement",
+      "title": "الإعسار والمصلح القضائي: إنقاذ التاجر من الديون المتراكمة",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#القانون التجاري",
+        "#الإعسار",
+        "#المصلح القضائي"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-bankruptcy-judicial-settlement.mp4",
+      "videoId": "1662042795593889",
+      "permalink": "https://www.facebook.com/reel/1662042795593889",
+      "source": "trending-topics.json",
+      "duration": "1د 4ث",
+      "size": 23064620,
+      "publishedAt": "2026-11-28T15:26:41.829Z"
     }
   ]
 }

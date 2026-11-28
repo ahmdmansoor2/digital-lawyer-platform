@@ -3146,6 +3146,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1694714005341661",
       "publishedAt": "2026-11-28T01:24:06.209Z"
+    },
+    {
+      "topicId": "trend-bankruptcy-judicial-settlement",
+      "kind": "short",
+      "videoId": "XEt0NDCjFVI",
+      "url": "https://www.youtube.com/watch?v=XEt0NDCjFVI",
+      "fbPermalink": "https://www.facebook.com/reel/1662042795593889",
+      "publishedAt": "2026-11-28T15:26:44.037Z"
+    },
+    {
+      "topicId": "trend-bankruptcy-judicial-settlement",
+      "title": "الإعسار والمصلح القضائي: إنقاذ التاجر من الديون المتراكمة — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-bankruptcy-judicial-settlement-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "_m6mqQwJoh0",
+      "url": "https://www.youtube.com/watch?v=_m6mqQwJoh0",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1662042795593889",
+      "publishedAt": "2026-11-28T15:27:11.781Z"
     }
   ]
 }
