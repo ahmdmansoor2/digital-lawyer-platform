@@ -3184,6 +3184,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1820967362518239",
       "publishedAt": "2026-11-28T23:40:22.809Z"
+    },
+    {
+      "topicId": "trend-rental-deposit-rights",
+      "kind": "short",
+      "videoId": "8SKjpv9Irak",
+      "url": "https://www.youtube.com/watch?v=8SKjpv9Irak",
+      "fbPermalink": "https://www.facebook.com/reel/1518452593547749",
+      "publishedAt": "2026-11-29T15:29:55.960Z"
+    },
+    {
+      "topicId": "trend-rental-deposit-rights",
+      "title": "تأمين الإيجار: حق المؤجر والمستأجر في استرداده أو مصادرته — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-rental-deposit-rights-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "7ponBjiyYXM",
+      "url": "https://www.youtube.com/watch?v=7ponBjiyYXM",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1518452593547749",
+      "publishedAt": "2026-11-29T15:30:24.697Z"
     }
   ]
 }
