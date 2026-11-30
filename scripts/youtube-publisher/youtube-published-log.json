@@ -3222,6 +3222,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/935368516330391",
       "publishedAt": "2026-11-30T00:02:06.859Z"
+    },
+    {
+      "topicId": "trend-small-claims-court",
+      "kind": "short",
+      "videoId": "qqQv_loJFrM",
+      "url": "https://www.youtube.com/watch?v=qqQv_loJFrM",
+      "fbPermalink": "https://www.facebook.com/reel/2046199123004201",
+      "publishedAt": "2026-11-30T19:02:59.363Z"
+    },
+    {
+      "topicId": "trend-small-claims-court",
+      "title": "المحكمة الاقتصادية: للدعاوى الصغيرة والمتوسطة في مصر — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-small-claims-court-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "RD6OgkD5C1I",
+      "url": "https://www.youtube.com/watch?v=RD6OgkD5C1I",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/2046199123004201",
+      "publishedAt": "2026-11-30T19:03:30.431Z"
     }
   ]
 }
