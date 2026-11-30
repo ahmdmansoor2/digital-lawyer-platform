@@ -4542,6 +4542,26 @@
       "duration": "49ث",
       "size": 14869739,
       "publishedAt": "2026-11-29T15:29:54.272Z"
+    },
+    {
+      "topicId": "trend-inheritance-debt-priority",
+      "title": "تسديد ديون المتوفى قبل توزيع التركة: من له الأولوية؟",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#الميراث",
+        "#ميراث"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-inheritance-debt-priority.mp4",
+      "videoId": "935368516330391",
+      "permalink": "https://www.facebook.com/reel/935368516330391",
+      "source": "trending-topics.json",
+      "duration": "42ث",
+      "size": 16721285,
+      "publishedAt": "2026-11-30T00:01:38.858Z"
     }
   ]
 }
