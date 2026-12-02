@@ -1,17 +1,21 @@
-name: 📢 النشر اليومي لقناة تيليجرام الرسمية (@MohamiDigital)
+name: 📢 النشر اليومي المتوسع لقناة تيليجرام الرسمية (@MohamiDigital)
 
 on:
   schedule:
-    # 10:30 ص بتوقيت القاهرة (08:30 UTC) يومياً — مبدأ قضائي / قاعدة قانونية
-    - cron: '30 8 * * *'
-    # 03:00 ع بتوقيت القاهرة (13:00 UTC) يومياً — المقال التشريعي اليومي
-    - cron: '0 13 * * *'
-    # 08:00 م بتوقيت القاهرة (18:00 UTC) الثلاثاء والخميس — أداة الأسبوع القانونية
-    - cron: '0 18 * * 2,4'
+    # 09:00 ص القاهرة (07:00 UTC) يومياً — صباح المحاكم والرول
+    - cron: '0 7 * * *'
+    # 11:30 ص القاهرة (09:30 UTC) يومياً — مبدأ قضائي / قاعدة قانونية
+    - cron: '30 9 * * *'
+    # 02:30 ع القاهرة (12:30 UTC) يومياً — صيغة اليوم الجاهزة
+    - cron: '30 12 * * *'
+    # 05:30 م القاهرة (15:30 UTC) يومياً — المقال التشريعي اليومي
+    - cron: '30 15 * * *'
+    # 09:00 م القاهرة (19:00 UTC) يومياً — بالتناوب: سؤال قانوني تفاعلي (Quiz) / أداة الأسبوع
+    - cron: '0 19 * * *'
   workflow_dispatch:
     inputs:
       mode:
-        description: 'وضع النشر (auto / precedent / article / tool)'
+        description: 'وضع النشر (auto / morning / precedent / template / article / quiz / tool)'
         required: false
         default: 'auto'
 
@@ -39,7 +43,7 @@ jobs:
           TELEGRAM_PUBLIC_CHANNEL_ID: '@MohamiDigital'
         run: |
           MODE="${{ github.event.inputs.mode }}"
-          if [ "$MODE" = "precedent" ] || [ "$MODE" = "article" ] || [ "$MODE" = "tool" ]; then
+          if [ -n "$MODE" ] && [ "$MODE" != "auto" ]; then
             node scripts/blog-publisher/telegram-channel-publisher.cjs --mode="$MODE"
           else
             node scripts/blog-publisher/telegram-channel-publisher.cjs --auto
