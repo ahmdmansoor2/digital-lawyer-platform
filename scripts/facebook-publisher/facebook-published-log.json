@@ -4583,6 +4583,26 @@
       "duration": "45ث",
       "size": 16672499,
       "publishedAt": "2026-11-30T19:02:57.137Z"
+    },
+    {
+      "topicId": "trend-workplace-harassment-law",
+      "title": "التحرش في مكان العمل: الحماية القانونية للموظف في مصر",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#قانون العمل",
+        "#قانون العمل الجديد"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-workplace-harassment-law.mp4",
+      "videoId": "1980708086223208",
+      "permalink": "https://www.facebook.com/reel/1980708086223208",
+      "source": "trending-topics.json",
+      "duration": "46ث",
+      "size": 14164663,
+      "publishedAt": "2026-12-02T02:04:40.767Z"
     }
   ]
 }
