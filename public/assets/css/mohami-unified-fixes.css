@@ -325,14 +325,14 @@ nav.site-mobile-dock {
   }
   .site-header .logo {
     order: 1;
-    font-size: 13.5px !important;
+    font-size: 12.5px !important;
     font-weight: 800 !important;
     gap: 4px !important;
     white-space: nowrap;
     flex-shrink: 0;
   }
   .site-header .logo span:first-child {
-    font-size: 18px !important;
+    font-size: 16px !important;
   }
   .site-header .header-inner > .no-print {
     order: 2;
@@ -344,27 +344,27 @@ nav.site-mobile-dock {
   }
   #mohamiQuickSearchBtn,
   #mohamiHeaderThemeBtn {
-    width: 30px !important;
-    max-width: 30px !important;
-    min-width: 30px !important;
-    height: 30px !important;
-    min-height: 30px !important;
-    padding: 4px 6px !important;
+    width: 28px !important;
+    max-width: 28px !important;
+    min-width: 28px !important;
+    height: 28px !important;
+    min-height: 28px !important;
+    padding: 3px 5px !important;
     overflow: hidden !important;
     white-space: nowrap !important;
     text-overflow: clip !important;
-    font-size: 13px !important;
+    font-size: 12px !important;
     line-height: 1 !important;
-    border-radius: 8px !important;
+    border-radius: 7px !important;
     display: inline-flex !important;
     align-items: center !important;
     justify-content: flex-start !important;
   }
   .site-header .header-inner > a[href="/"] {
     order: 3;
-    padding: 5px 9px !important;
-    font-size: 11px !important;
-    border-radius: 8px !important;
+    padding: 5px 7px !important;
+    font-size: 10.5px !important;
+    border-radius: 7px !important;
     white-space: nowrap;
     flex-shrink: 0;
   }
