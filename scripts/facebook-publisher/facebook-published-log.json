@@ -4603,6 +4603,27 @@
       "duration": "46ث",
       "size": 14164663,
       "publishedAt": "2026-12-02T02:04:40.767Z"
+    },
+    {
+      "topicId": "trend-real-estate-fraud",
+      "title": "الاحتيال العقاري في مصر: كيف تحمي نفسك قبل شراء شقة؟",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#قانون عقاري",
+        "#الاحتيال العقاري",
+        "#بيع وحدات وهمية"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-real-estate-fraud.mp4",
+      "videoId": "1725104392544029",
+      "permalink": "https://www.facebook.com/reel/1725104392544029",
+      "source": "trending-topics.json",
+      "duration": "1د 5ث",
+      "size": 39152607,
+      "publishedAt": "2026-12-03T07:01:37.399Z"
     }
   ]
 }

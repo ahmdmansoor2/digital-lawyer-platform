@@ -3260,6 +3260,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1980708086223208",
       "publishedAt": "2026-12-02T02:05:01.631Z"
+    },
+    {
+      "topicId": "trend-real-estate-fraud",
+      "kind": "short",
+      "videoId": "5AMq_AnWk7s",
+      "url": "https://www.youtube.com/watch?v=5AMq_AnWk7s",
+      "fbPermalink": "https://www.facebook.com/reel/1725104392544029",
+      "publishedAt": "2026-12-03T07:01:39.752Z"
+    },
+    {
+      "topicId": "trend-real-estate-fraud",
+      "title": "الاحتيال العقاري في مصر: كيف تحمي نفسك قبل شراء شقة؟ — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-real-estate-fraud-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "_SLN-ATqf6A",
+      "url": "https://www.youtube.com/watch?v=_SLN-ATqf6A",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1725104392544029",
+      "publishedAt": "2026-12-03T07:02:12.789Z"
     }
   ]
 }
