@@ -1,11 +1,11 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T07:40:06.976Z",
+  "generatedAt": "2026-12-04T20:33:26.924Z",
   "status": "error",
   "blogArticles": 405,
-  "fbPosts": 1,
-  "reels": 1,
-  "ghRuns": 14,
+  "fbPosts": 3,
+  "reels": 2,
+  "ghRuns": 19,
   "checks": [
     {
       "name": "site_root",
