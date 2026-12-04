@@ -3279,6 +3279,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1725104392544029",
       "publishedAt": "2026-12-03T07:02:12.789Z"
+    },
+    {
+      "topicId": "trend-paternity-dna-test",
+      "kind": "short",
+      "videoId": "6FtG-HnUA6Q",
+      "url": "https://www.youtube.com/watch?v=6FtG-HnUA6Q",
+      "fbPermalink": "https://www.facebook.com/reel/2358241608086357",
+      "publishedAt": "2026-12-04T07:01:02.806Z"
+    },
+    {
+      "topicId": "trend-paternity-dna-test",
+      "title": "إثبات النسب بـ تحليل الـ DNA: شروطه وحجيته في القانون المصري — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-paternity-dna-test-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "4W6QFhOhiQ8",
+      "url": "https://www.youtube.com/watch?v=4W6QFhOhiQ8",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/2358241608086357",
+      "publishedAt": "2026-12-04T07:01:33.501Z"
     }
   ]
 }
