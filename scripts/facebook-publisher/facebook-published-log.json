@@ -4645,6 +4645,27 @@
       "duration": "55ث",
       "size": 27213713,
       "publishedAt": "2026-12-04T07:00:59.984Z"
+    },
+    {
+      "topicId": "trend-tax-evasion-penalties",
+      "title": "التهرب الضريبي في مصر: العقوبات وكيف تتجنبها قانونيًا",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#قانون ضريبي",
+        "#ضريبة",
+        "#ضريبة القيمة المضافة"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-tax-evasion-penalties.mp4",
+      "videoId": "1473869424809133",
+      "permalink": "https://www.facebook.com/reel/1473869424809133",
+      "source": "trending-topics.json",
+      "duration": "1د 2ث",
+      "size": 20663938,
+      "publishedAt": "2026-12-04T18:00:31.017Z"
     }
   ]
 }

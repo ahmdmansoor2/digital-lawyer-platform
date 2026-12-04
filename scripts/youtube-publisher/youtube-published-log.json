@@ -3298,6 +3298,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/2358241608086357",
       "publishedAt": "2026-12-04T07:01:33.501Z"
+    },
+    {
+      "topicId": "trend-tax-evasion-penalties",
+      "kind": "short",
+      "videoId": "VOSgHZmxj-A",
+      "url": "https://www.youtube.com/watch?v=VOSgHZmxj-A",
+      "fbPermalink": "https://www.facebook.com/reel/1473869424809133",
+      "publishedAt": "2026-12-04T18:00:32.919Z"
+    },
+    {
+      "topicId": "trend-tax-evasion-penalties",
+      "title": "التهرب الضريبي في مصر: العقوبات وكيف تتجنبها قانونيًا — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-tax-evasion-penalties-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "LiUM7Z_Mu78",
+      "url": "https://www.youtube.com/watch?v=LiUM7Z_Mu78",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1473869424809133",
+      "publishedAt": "2026-12-04T18:01:10.692Z"
     }
   ]
 }
