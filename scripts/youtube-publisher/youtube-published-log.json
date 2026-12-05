@@ -3317,6 +3317,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1473869424809133",
       "publishedAt": "2026-12-04T18:01:10.692Z"
+    },
+    {
+      "topicId": "trend-travel-ban-reasons",
+      "kind": "short",
+      "videoId": "ltHQ6Nc4PAA",
+      "url": "https://www.youtube.com/watch?v=ltHQ6Nc4PAA",
+      "fbPermalink": "https://www.facebook.com/reel/1872436210621515",
+      "publishedAt": "2026-12-05T00:55:52.984Z"
+    },
+    {
+      "topicId": "trend-travel-ban-reasons",
+      "title": "منع السفر في القانون المصري: متى يصدر وكيف ترفعه؟ — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-travel-ban-reasons-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "0di6ZQEOD2Y",
+      "url": "https://www.youtube.com/watch?v=0di6ZQEOD2Y",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1872436210621515",
+      "publishedAt": "2026-12-05T00:56:44.290Z"
     }
   ]
 }
