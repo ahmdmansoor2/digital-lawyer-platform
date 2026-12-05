@@ -4687,6 +4687,26 @@
       "duration": "1د 8ث",
       "size": 28713366,
       "publishedAt": "2026-12-05T00:55:50.987Z"
+    },
+    {
+      "topicId": "trend-prenuptial-agreement",
+      "title": "عقد الزواج وشروطه الاتفاقية: ما يجوز وما لا يجوز بين الزوجين",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#قانون الأسرة",
+        "#قانون الزواج الجديد"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-prenuptial-agreement.mp4",
+      "videoId": "1698062691931202",
+      "permalink": "https://www.facebook.com/reel/1698062691931202",
+      "source": "trending-topics.json",
+      "duration": "53ث",
+      "size": 23872059,
+      "publishedAt": "2026-12-05T15:32:19.802Z"
     }
   ]
 }

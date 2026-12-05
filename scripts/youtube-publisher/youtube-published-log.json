@@ -3336,6 +3336,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1872436210621515",
       "publishedAt": "2026-12-05T00:56:44.290Z"
+    },
+    {
+      "topicId": "trend-prenuptial-agreement",
+      "kind": "short",
+      "videoId": "lU0AmUNh0_0",
+      "url": "https://www.youtube.com/watch?v=lU0AmUNh0_0",
+      "fbPermalink": "https://www.facebook.com/reel/1698062691931202",
+      "publishedAt": "2026-12-05T15:32:21.256Z"
+    },
+    {
+      "topicId": "trend-prenuptial-agreement",
+      "title": "عقد الزواج وشروطه الاتفاقية: ما يجوز وما لا يجوز بين الزوجين — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-prenuptial-agreement-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "TkcowhQNx-8",
+      "url": "https://www.youtube.com/watch?v=TkcowhQNx-8",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1698062691931202",
+      "publishedAt": "2026-12-05T15:32:47.787Z"
     }
   ]
 }
