@@ -3355,6 +3355,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1698062691931202",
       "publishedAt": "2026-12-05T15:32:47.787Z"
+    },
+    {
+      "topicId": "trend-criminal-investigation-rights",
+      "kind": "short",
+      "videoId": "h9S8xOV_T44",
+      "url": "https://www.youtube.com/watch?v=h9S8xOV_T44",
+      "fbPermalink": "https://www.facebook.com/reel/2021037078591785",
+      "publishedAt": "2026-12-06T00:01:16.785Z"
+    },
+    {
+      "topicId": "trend-criminal-investigation-rights",
+      "title": "حقوق المتهم أثناء التحقيق الجنائي: دليلك القانوني الكامل — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-criminal-investigation-rights-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "K7Dhy7lLVW8",
+      "url": "https://www.youtube.com/watch?v=K7Dhy7lLVW8",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/2021037078591785",
+      "publishedAt": "2026-12-06T00:01:47.362Z"
     }
   ]
 }

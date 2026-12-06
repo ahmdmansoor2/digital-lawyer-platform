@@ -4707,6 +4707,27 @@
       "duration": "53ث",
       "size": 23872059,
       "publishedAt": "2026-12-05T15:32:19.802Z"
+    },
+    {
+      "topicId": "trend-criminal-investigation-rights",
+      "title": "حقوق المتهم أثناء التحقيق الجنائي: دليلك القانوني الكامل",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#القانون الجنائي",
+        "#التحقيق الجنائي",
+        "#حقوق المتهم"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-criminal-investigation-rights.mp4",
+      "videoId": "2021037078591785",
+      "permalink": "https://www.facebook.com/reel/2021037078591785",
+      "source": "trending-topics.json",
+      "duration": "1د 2ث",
+      "size": 24346891,
+      "publishedAt": "2026-12-06T00:01:14.877Z"
     }
   ]
 }
