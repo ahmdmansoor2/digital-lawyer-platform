@@ -3374,6 +3374,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/2021037078591785",
       "publishedAt": "2026-12-06T00:01:47.362Z"
+    },
+    {
+      "topicId": "trend-rent-eviction-cases",
+      "kind": "short",
+      "videoId": "CL2FzTRhdTk",
+      "url": "https://www.youtube.com/watch?v=CL2FzTRhdTk",
+      "fbPermalink": "https://www.facebook.com/reel/1134786956065351",
+      "publishedAt": "2026-12-06T15:34:42.737Z"
+    },
+    {
+      "topicId": "trend-rent-eviction-cases",
+      "title": "دعوى إخلاء المستأجر: إجراءاتها ومستنداتها وأسباب رفضها — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-rent-eviction-cases-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "mAc-tDVsGlk",
+      "url": "https://www.youtube.com/watch?v=mAc-tDVsGlk",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1134786956065351",
+      "publishedAt": "2026-12-06T15:35:09.115Z"
     }
   ]
 }
