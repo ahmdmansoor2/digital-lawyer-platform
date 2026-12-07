@@ -3393,6 +3393,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1134786956065351",
       "publishedAt": "2026-12-06T15:35:09.115Z"
+    },
+    {
+      "topicId": "trend-alimony-calculation-egypt",
+      "kind": "short",
+      "videoId": "boHjb3W7Lag",
+      "url": "https://www.youtube.com/watch?v=boHjb3W7Lag",
+      "fbPermalink": "https://www.facebook.com/reel/1185545377240343",
+      "publishedAt": "2026-12-07T00:08:05.962Z"
+    },
+    {
+      "topicId": "trend-alimony-calculation-egypt",
+      "title": "نفقة الزوجة والأبناء في مصر: كيف تُحسب ومتى تُرفع؟ — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-alimony-calculation-egypt-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "dXTszX-3aYA",
+      "url": "https://www.youtube.com/watch?v=dXTszX-3aYA",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1185545377240343",
+      "publishedAt": "2026-12-07T00:08:29.105Z"
     }
   ]
 }
