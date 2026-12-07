@@ -3412,6 +3412,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1185545377240343",
       "publishedAt": "2026-12-07T00:08:29.105Z"
+    },
+    {
+      "topicId": "trend-labor-dismissal-compensation",
+      "kind": "short",
+      "videoId": "dFfFG34YuEc",
+      "url": "https://www.youtube.com/watch?v=dFfFG34YuEc",
+      "fbPermalink": "https://www.facebook.com/reel/2331397980982730",
+      "publishedAt": "2026-12-07T19:07:02.799Z"
+    },
+    {
+      "topicId": "trend-labor-dismissal-compensation",
+      "title": "التعويض عن الفصل التعسفي: حساب الأجور والخدمة في مصر — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-labor-dismissal-compensation-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "KQ05fy4nuXA",
+      "url": "https://www.youtube.com/watch?v=KQ05fy4nuXA",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/2331397980982730",
+      "publishedAt": "2026-12-07T19:07:40.001Z"
     }
   ]
 }

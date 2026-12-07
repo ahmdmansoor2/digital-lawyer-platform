@@ -4770,6 +4770,27 @@
       "duration": "47ث",
       "size": 19555309,
       "publishedAt": "2026-12-07T00:08:03.574Z"
+    },
+    {
+      "topicId": "trend-labor-dismissal-compensation",
+      "title": "التعويض عن الفصل التعسفي: حساب الأجور والخدمة في مصر",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#قانون العمل",
+        "#فصل تعسفي",
+        "#فصل تعسفى من العمل"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-labor-dismissal-compensation.mp4",
+      "videoId": "2331397980982730",
+      "permalink": "https://www.facebook.com/reel/2331397980982730",
+      "source": "trending-topics.json",
+      "duration": "1د 0ث",
+      "size": 19347643,
+      "publishedAt": "2026-12-07T19:07:00.660Z"
     }
   ]
 }
