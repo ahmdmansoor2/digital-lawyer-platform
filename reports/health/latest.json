@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T18:52:31.430Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T17:56:53.464Z",
   "status": "error",
   "blogArticles": 405,
-  "fbPosts": 2,
-  "reels": 1,
-  "ghRuns": 11,
+  "fbPosts": 1,
+  "reels": 0,
+  "ghRuns": 18,
   "checks": [
     {
       "name": "site_root",
@@ -46,8 +46,8 @@
     {
       "name": "facebook",
       "label": "فيسبوك: منشورات اليوم والصور والريلز",
-      "status": "ok",
-      "findings": 0
+      "status": "warn",
+      "findings": 1
     },
     {
       "name": "github_runs",
