@@ -3469,6 +3469,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1347422134142227",
       "publishedAt": "2026-12-09T03:43:11.228Z"
+    },
+    {
+      "topicId": "blog-power-of-attorney-egypt",
+      "kind": "short",
+      "videoId": "p3spIfBkWko",
+      "url": "https://www.youtube.com/watch?v=p3spIfBkWko",
+      "fbPermalink": "https://www.facebook.com/reel/1814082556560179",
+      "publishedAt": "2026-12-09T20:38:47.908Z"
+    },
+    {
+      "topicId": "blog-power-of-attorney-egypt",
+      "title": "التوكيل الرسمي في مصر: الدليل القانوني الشامل للأنواع والشروط والمخاطر وطرق الإل — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-power-of-attorney-egypt-wide.mp4",
+      "source": "blog",
+      "videoId": "ah7701T6LuM",
+      "url": "https://www.youtube.com/watch?v=ah7701T6LuM",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1814082556560179",
+      "publishedAt": "2026-12-09T20:39:08.606Z"
     }
   ]
 }
