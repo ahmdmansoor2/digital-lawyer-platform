@@ -4812,6 +4812,27 @@
       "duration": "59ث",
       "size": 14297571,
       "publishedAt": "2026-12-08T18:08:00.297Z"
+    },
+    {
+      "topicId": "trend-traffic-accident-claims",
+      "title": "حوادث الطرق في مصر: التعويضات والإجراءات القانونية",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#القانون المدني",
+        "#حادث سير",
+        "#حادث سير اليوم في مصر"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-traffic-accident-claims.mp4",
+      "videoId": "1347422134142227",
+      "permalink": "https://www.facebook.com/reel/1347422134142227",
+      "source": "trending-topics.json",
+      "duration": "51ث",
+      "size": 23577069,
+      "publishedAt": "2026-12-09T03:42:45.993Z"
     }
   ]
 }

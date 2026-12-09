@@ -3450,6 +3450,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1903079544480323",
       "publishedAt": "2026-12-08T18:08:27.588Z"
+    },
+    {
+      "topicId": "trend-traffic-accident-claims",
+      "kind": "short",
+      "videoId": "j9mSXKXyukk",
+      "url": "https://www.youtube.com/watch?v=j9mSXKXyukk",
+      "fbPermalink": "https://www.facebook.com/reel/1347422134142227",
+      "publishedAt": "2026-12-09T03:42:48.116Z"
+    },
+    {
+      "topicId": "trend-traffic-accident-claims",
+      "title": "حوادث الطرق في مصر: التعويضات والإجراءات القانونية — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-trend-traffic-accident-claims-wide.mp4",
+      "source": "trending-topics.json",
+      "videoId": "wcqt5cQEvl4",
+      "url": "https://www.youtube.com/watch?v=wcqt5cQEvl4",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1347422134142227",
+      "publishedAt": "2026-12-09T03:43:11.228Z"
     }
   ]
 }
