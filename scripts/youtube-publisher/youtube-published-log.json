@@ -3488,6 +3488,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1814082556560179",
       "publishedAt": "2026-12-09T20:39:08.606Z"
+    },
+    {
+      "topicId": "blog-cheque-return-egypt",
+      "kind": "short",
+      "videoId": "6HY5_JkW3sE",
+      "url": "https://www.youtube.com/watch?v=6HY5_JkW3sE",
+      "fbPermalink": "https://www.facebook.com/reel/3290699064449076",
+      "publishedAt": "2026-12-10T22:28:16.756Z"
+    },
+    {
+      "topicId": "blog-cheque-return-egypt",
+      "title": "رجوع الشيك بدون رصيد: دليل التحصيل والعقوبات وطرق الحجز — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-cheque-return-egypt-wide.mp4",
+      "source": "blog",
+      "videoId": "roa0XVHrYA4",
+      "url": "https://www.youtube.com/watch?v=roa0XVHrYA4",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/3290699064449076",
+      "publishedAt": "2026-12-10T22:28:42.703Z"
     }
   ]
 }
