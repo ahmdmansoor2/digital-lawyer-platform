@@ -3507,6 +3507,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/3290699064449076",
       "publishedAt": "2026-12-10T22:28:42.703Z"
+    },
+    {
+      "topicId": "blog-company-formation-egypt",
+      "kind": "short",
+      "videoId": "qaPPieKqoaY",
+      "url": "https://www.youtube.com/watch?v=qaPPieKqoaY",
+      "fbPermalink": "https://www.facebook.com/reel/1746024110245565",
+      "publishedAt": "2026-12-11T23:18:41.805Z"
+    },
+    {
+      "topicId": "blog-company-formation-egypt",
+      "title": "تأسيس شركة في مصر: أنواع الشركات واختلافاتها وأفضل اختيار لعملك — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-company-formation-egypt-wide.mp4",
+      "source": "blog",
+      "videoId": "vFXaucikYtI",
+      "url": "https://www.youtube.com/watch?v=vFXaucikYtI",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1746024110245565",
+      "publishedAt": "2026-12-11T23:19:14.380Z"
     }
   ]
 }
