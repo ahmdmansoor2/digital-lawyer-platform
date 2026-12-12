@@ -3526,6 +3526,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1746024110245565",
       "publishedAt": "2026-12-11T23:19:14.380Z"
+    },
+    {
+      "topicId": "blog-consumer-rights-egypt",
+      "kind": "short",
+      "videoId": "YnuJDXHZJso",
+      "url": "https://www.youtube.com/watch?v=YnuJDXHZJso",
+      "fbPermalink": "https://www.facebook.com/reel/2300696567168834",
+      "publishedAt": "2026-12-12T22:01:36.260Z"
+    },
+    {
+      "topicId": "blog-consumer-rights-egypt",
+      "title": "حقوق المستهلك في مصر: الدليل القانوني الشامل لاسترجاع السلعة المعيبة واسترداد حق — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-consumer-rights-egypt-wide.mp4",
+      "source": "blog",
+      "videoId": "C-ebsAgAO3Q",
+      "url": "https://www.youtube.com/watch?v=C-ebsAgAO3Q",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/2300696567168834",
+      "publishedAt": "2026-12-12T22:02:06.416Z"
     }
   ]
 }
