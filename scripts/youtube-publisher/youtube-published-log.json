@@ -3545,6 +3545,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/2300696567168834",
       "publishedAt": "2026-12-12T22:02:06.416Z"
+    },
+    {
+      "topicId": "blog-civil-marriage-contract",
+      "kind": "short",
+      "videoId": "FnuI0_9RJpo",
+      "url": "https://www.youtube.com/watch?v=FnuI0_9RJpo",
+      "fbPermalink": "https://www.facebook.com/reel/2983498248685268",
+      "publishedAt": "2026-12-13T21:22:42.057Z"
+    },
+    {
+      "topicId": "blog-civil-marriage-contract",
+      "title": "عقد الزواج المدني وخلافاته في القانون المصري: الدليل القانوني الشامل للأزواج وال — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-civil-marriage-contract-wide.mp4",
+      "source": "blog",
+      "videoId": "vS4d0KODTOk",
+      "url": "https://www.youtube.com/watch?v=vS4d0KODTOk",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/2983498248685268",
+      "publishedAt": "2026-12-13T21:23:19.376Z"
     }
   ]
 }
