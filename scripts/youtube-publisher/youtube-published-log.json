@@ -3564,6 +3564,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/2983498248685268",
       "publishedAt": "2026-12-13T21:23:19.376Z"
+    },
+    {
+      "topicId": "blog-execution-judgments-egypt",
+      "kind": "short",
+      "videoId": "VszEPqK7dKc",
+      "url": "https://www.youtube.com/watch?v=VszEPqK7dKc",
+      "fbPermalink": "https://www.facebook.com/reel/2529911311101670",
+      "publishedAt": "2026-12-15T01:25:07.001Z"
+    },
+    {
+      "topicId": "blog-execution-judgments-egypt",
+      "title": "التنفيذ الجبري للأحكام في مصر: كيف تستوفي حقك بعد الحكم؟ — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-execution-judgments-egypt-wide.mp4",
+      "source": "blog",
+      "videoId": "KVo3ywVeXyQ",
+      "url": "https://www.youtube.com/watch?v=KVo3ywVeXyQ",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/2529911311101670",
+      "publishedAt": "2026-12-15T01:25:38.157Z"
     }
   ]
 }
