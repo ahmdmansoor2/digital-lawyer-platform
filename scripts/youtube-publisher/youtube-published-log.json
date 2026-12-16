@@ -3602,6 +3602,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/996556273223410",
       "publishedAt": "2026-12-16T02:15:32.724Z"
+    },
+    {
+      "topicId": "blog-divorce-procedures-egypt",
+      "kind": "short",
+      "videoId": "ugKwM-IQIDw",
+      "url": "https://www.youtube.com/watch?v=ugKwM-IQIDw",
+      "fbPermalink": "https://www.facebook.com/reel/1718482396384436",
+      "publishedAt": "2026-12-16T17:07:23.491Z"
+    },
+    {
+      "topicId": "blog-divorce-procedures-egypt",
+      "title": "إجراءات الطلاق في مصر: من التوثيق الودي إلى محكمة الأسرة خطوة بخطوة — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-divorce-procedures-egypt-wide.mp4",
+      "source": "blog",
+      "videoId": "yaHTXwZdYh8",
+      "url": "https://www.youtube.com/watch?v=yaHTXwZdYh8",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1718482396384436",
+      "publishedAt": "2026-12-16T17:07:59.427Z"
     }
   ]
 }
