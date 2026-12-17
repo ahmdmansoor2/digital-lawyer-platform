@@ -3640,6 +3640,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1181257091219835",
       "publishedAt": "2026-12-17T00:01:34.991Z"
+    },
+    {
+      "topicId": "blog-late-tenant-payment",
+      "kind": "short",
+      "videoId": "cB3TDj0kms4",
+      "url": "https://www.youtube.com/watch?v=cB3TDj0kms4",
+      "fbPermalink": "https://www.facebook.com/reel/1633310065148054",
+      "publishedAt": "2026-12-17T12:52:25.526Z"
+    },
+    {
+      "topicId": "blog-late-tenant-payment",
+      "title": "تأخر سداد الإيجار في القانون المصري: الإجراءات القانونية واستصدار حكم إخلاء — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-late-tenant-payment-wide.mp4",
+      "source": "blog",
+      "videoId": "fjdol9pZAPg",
+      "url": "https://www.youtube.com/watch?v=fjdol9pZAPg",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1633310065148054",
+      "publishedAt": "2026-12-17T12:52:44.805Z"
     }
   ]
 }
