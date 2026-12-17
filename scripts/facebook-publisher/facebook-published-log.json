@@ -5042,6 +5042,27 @@
       "duration": "45ث",
       "size": 9800315,
       "publishedAt": "2026-12-17T12:52:23.578Z"
+    },
+    {
+      "topicId": "blog-law-firm-marketing",
+      "title": "التسويق لمكتب المحاماة: كيف تجذب موكلك بدون إعلانات مكلفة",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#المحامي",
+        "#قانونية",
+        "#ممتازة"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-law-firm-marketing.mp4",
+      "videoId": "1616248983591932",
+      "permalink": "https://www.facebook.com/reel/1616248983591932",
+      "source": "blog",
+      "duration": "52ث",
+      "size": 24077943,
+      "publishedAt": "2026-12-17T19:45:21.882Z"
     }
   ]
 }

@@ -3659,6 +3659,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1633310065148054",
       "publishedAt": "2026-12-17T12:52:44.805Z"
+    },
+    {
+      "topicId": "blog-law-firm-marketing",
+      "kind": "short",
+      "videoId": "lRlMj8aqhTg",
+      "url": "https://www.youtube.com/watch?v=lRlMj8aqhTg",
+      "fbPermalink": "https://www.facebook.com/reel/1616248983591932",
+      "publishedAt": "2026-12-17T19:45:24.108Z"
+    },
+    {
+      "topicId": "blog-law-firm-marketing",
+      "title": "التسويق لمكتب المحاماة: كيف تجذب موكلك بدون إعلانات مكلفة — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-law-firm-marketing-wide.mp4",
+      "source": "blog",
+      "videoId": "Co4JcBRAHbs",
+      "url": "https://www.youtube.com/watch?v=Co4JcBRAHbs",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1616248983591932",
+      "publishedAt": "2026-12-17T19:45:59.495Z"
     }
   ]
 }
