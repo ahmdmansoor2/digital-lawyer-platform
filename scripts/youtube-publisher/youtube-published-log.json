@@ -3621,6 +3621,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1718482396384436",
       "publishedAt": "2026-12-16T17:07:59.427Z"
+    },
+    {
+      "topicId": "blog-inheritance-shares-egypt",
+      "kind": "short",
+      "videoId": "tStnjsKbkMQ",
+      "url": "https://www.youtube.com/watch?v=tStnjsKbkMQ",
+      "fbPermalink": "https://www.facebook.com/reel/1181257091219835",
+      "publishedAt": "2026-12-17T00:00:59.963Z"
+    },
+    {
+      "topicId": "blog-inheritance-shares-egypt",
+      "title": "الميراث في مصر: دليل شامل وفهم بسيط لقواعد أنصبة الورثة وقسمة التركة — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-inheritance-shares-egypt-wide.mp4",
+      "source": "blog",
+      "videoId": "OVFTBEeRcpU",
+      "url": "https://www.youtube.com/watch?v=OVFTBEeRcpU",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1181257091219835",
+      "publishedAt": "2026-12-17T00:01:34.991Z"
     }
   ]
 }
