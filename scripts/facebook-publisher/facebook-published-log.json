@@ -5063,6 +5063,27 @@
       "duration": "52ث",
       "size": 24077943,
       "publishedAt": "2026-12-17T19:45:21.882Z"
+    },
+    {
+      "topicId": "blog-courtroom-advocacy",
+      "title": "فن المرافعة أمام المحاكم: دليلك الشامل للاحتراف",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#المرافعة",
+        "#قراءة",
+        "#مذكرة"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-courtroom-advocacy.mp4",
+      "videoId": "2165849014296147",
+      "permalink": "https://www.facebook.com/reel/2165849014296147",
+      "source": "blog",
+      "duration": "43ث",
+      "size": 19231774,
+      "publishedAt": "2026-12-18T12:32:51.328Z"
     }
   ]
 }

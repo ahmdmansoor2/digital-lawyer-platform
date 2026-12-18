@@ -3678,6 +3678,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1616248983591932",
       "publishedAt": "2026-12-17T19:45:59.495Z"
+    },
+    {
+      "topicId": "blog-courtroom-advocacy",
+      "kind": "short",
+      "videoId": "fb0mDiWhKTY",
+      "url": "https://www.youtube.com/watch?v=fb0mDiWhKTY",
+      "fbPermalink": "https://www.facebook.com/reel/2165849014296147",
+      "publishedAt": "2026-12-18T12:32:53.589Z"
+    },
+    {
+      "topicId": "blog-courtroom-advocacy",
+      "title": "فن المرافعة أمام المحاكم: دليلك الشامل للاحتراف — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-courtroom-advocacy-wide.mp4",
+      "source": "blog",
+      "videoId": "btS65RyTa0k",
+      "url": "https://www.youtube.com/watch?v=btS65RyTa0k",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/2165849014296147",
+      "publishedAt": "2026-12-18T12:33:19.479Z"
     }
   ]
 }
