@@ -3697,6 +3697,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/2165849014296147",
       "publishedAt": "2026-12-18T12:33:19.479Z"
+    },
+    {
+      "topicId": "blog-tech-for-lawyers",
+      "kind": "short",
+      "videoId": "zZYtgV-4M7U",
+      "url": "https://www.youtube.com/watch?v=zZYtgV-4M7U",
+      "fbPermalink": "https://www.facebook.com/reel/1725587199200187",
+      "publishedAt": "2026-12-18T19:43:54.456Z"
+    },
+    {
+      "topicId": "blog-tech-for-lawyers",
+      "title": "التكنولوجيا القانونية: لماذا المحامي الذكي هو المحامي الناجح؟ — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-tech-for-lawyers-wide.mp4",
+      "source": "blog",
+      "videoId": "Oz7cv8uo0eI",
+      "url": "https://www.youtube.com/watch?v=Oz7cv8uo0eI",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1725587199200187",
+      "publishedAt": "2026-12-18T19:44:29.152Z"
     }
   ]
 }
