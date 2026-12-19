@@ -3735,6 +3735,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1722368622947505",
       "publishedAt": "2026-12-19T11:55:59.842Z"
+    },
+    {
+      "topicId": "blog-legal-practice-tips",
+      "kind": "short",
+      "videoId": "GLxCBCw3uVk",
+      "url": "https://www.youtube.com/watch?v=GLxCBCw3uVk",
+      "fbPermalink": "https://www.facebook.com/reel/3256510051346767",
+      "publishedAt": "2026-12-19T16:59:26.606Z"
+    },
+    {
+      "topicId": "blog-legal-practice-tips",
+      "title": "10 نصائح ذهبية لإدارة مكتب المحاماة باحترافية — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-legal-practice-tips-wide.mp4",
+      "source": "blog",
+      "videoId": "TAWDdxly9zM",
+      "url": "https://www.youtube.com/watch?v=TAWDdxly9zM",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/3256510051346767",
+      "publishedAt": "2026-12-19T17:00:10.440Z"
     }
   ]
 }
