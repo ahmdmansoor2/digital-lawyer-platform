@@ -5105,6 +5105,27 @@
       "duration": "57ث",
       "size": 17336410,
       "publishedAt": "2026-12-18T19:43:51.485Z"
+    },
+    {
+      "topicId": "blog-case-management-guide",
+      "title": "الدليل الشامل لإدارة القضايا: من القيد إلى الحكم",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#إدارة",
+        "#القضايا",
+        "#الدليل"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-case-management-guide.mp4",
+      "videoId": "1722368622947505",
+      "permalink": "https://www.facebook.com/reel/1722368622947505",
+      "source": "blog",
+      "duration": "1د 0ث",
+      "size": 22742651,
+      "publishedAt": "2026-12-19T11:55:30.193Z"
     }
   ]
 }

@@ -3716,6 +3716,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1725587199200187",
       "publishedAt": "2026-12-18T19:44:29.152Z"
+    },
+    {
+      "topicId": "blog-case-management-guide",
+      "kind": "short",
+      "videoId": "pfo6UbAm39c",
+      "url": "https://www.youtube.com/watch?v=pfo6UbAm39c",
+      "fbPermalink": "https://www.facebook.com/reel/1722368622947505",
+      "publishedAt": "2026-12-19T11:55:32.191Z"
+    },
+    {
+      "topicId": "blog-case-management-guide",
+      "title": "الدليل الشامل لإدارة القضايا: من القيد إلى الحكم — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-blog-case-management-guide-wide.mp4",
+      "source": "blog",
+      "videoId": "Iezc9e1guf8",
+      "url": "https://www.youtube.com/watch?v=Iezc9e1guf8",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1722368622947505",
+      "publishedAt": "2026-12-19T11:55:59.842Z"
     }
   ]
 }
