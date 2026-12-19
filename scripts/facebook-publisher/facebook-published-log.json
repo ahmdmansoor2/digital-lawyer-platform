@@ -5147,6 +5147,26 @@
       "duration": "1د 12ث",
       "size": 35629120,
       "publishedAt": "2026-12-19T16:59:24.808Z"
+    },
+    {
+      "topicId": "demo-001",
+      "title": "حقوقك في إجازة رعاية الطفل",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#قانون عمالي",
+        "#إجازة",
+        "#رعاية الطفل"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-demo-001.mp4",
+      "videoId": "1193690916547617",
+      "permalink": "https://www.facebook.com/reel/1193690916547617",
+      "duration": "45ث",
+      "size": 17997301,
+      "publishedAt": "2026-12-19T21:12:38.443Z"
     }
   ]
 }

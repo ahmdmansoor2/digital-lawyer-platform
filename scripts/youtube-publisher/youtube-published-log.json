@@ -3754,6 +3754,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/3256510051346767",
       "publishedAt": "2026-12-19T17:00:10.440Z"
+    },
+    {
+      "topicId": "demo-001",
+      "kind": "short",
+      "videoId": "NI3R39d9iFM",
+      "url": "https://www.youtube.com/watch?v=NI3R39d9iFM",
+      "fbPermalink": "https://www.facebook.com/reel/1193690916547617",
+      "publishedAt": "2026-12-19T21:12:40.306Z"
+    },
+    {
+      "topicId": "demo-001",
+      "title": "حقوقك في إجازة رعاية الطفل — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-demo-001-wide.mp4",
+      "source": "fb-log",
+      "videoId": "5ozIYBaC4hI",
+      "url": "https://www.youtube.com/watch?v=5ozIYBaC4hI",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1193690916547617",
+      "publishedAt": "2026-12-19T21:13:06.219Z"
     }
   ]
 }
