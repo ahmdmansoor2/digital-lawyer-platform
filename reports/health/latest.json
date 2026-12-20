@@ -1,10 +1,10 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T17:04:01.126Z",
+  "generatedAt": "2026-12-20T21:18:55.025Z",
   "status": "error",
   "blogArticles": 405,
-  "fbPosts": 1,
-  "reels": 1,
+  "fbPosts": 2,
+  "reels": 2,
   "ghRuns": 22,
   "checks": [
     {
