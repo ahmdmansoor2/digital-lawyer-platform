@@ -3773,6 +3773,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1193690916547617",
       "publishedAt": "2026-12-19T21:13:06.219Z"
+    },
+    {
+      "topicId": "demo-002",
+      "kind": "short",
+      "videoId": "Ym2pUiFm3f8",
+      "url": "https://www.youtube.com/watch?v=Ym2pUiFm3f8",
+      "fbPermalink": "https://www.facebook.com/reel/1705526394365144",
+      "publishedAt": "2026-12-20T12:00:52.568Z"
+    },
+    {
+      "topicId": "demo-002",
+      "title": "الفرق بين الطعن بالنقض والاستئناف — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-demo-002-wide.mp4",
+      "source": "fb-log",
+      "videoId": "KZYQgmLRLgc",
+      "url": "https://www.youtube.com/watch?v=KZYQgmLRLgc",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/1705526394365144",
+      "publishedAt": "2026-12-20T12:01:23.845Z"
     }
   ]
 }
