@@ -3792,6 +3792,25 @@
       "kind": "video",
       "fbPermalink": "https://www.facebook.com/reel/1705526394365144",
       "publishedAt": "2026-12-20T12:01:23.845Z"
+    },
+    {
+      "topicId": "demo-003",
+      "kind": "short",
+      "videoId": "YdWEkNyDNVo",
+      "url": "https://www.youtube.com/watch?v=YdWEkNyDNVo",
+      "fbPermalink": "https://www.facebook.com/reel/2795810414194668",
+      "publishedAt": "2026-12-20T17:14:30.883Z"
+    },
+    {
+      "topicId": "demo-003",
+      "title": "متى يحق لك فسخ العقد من طرف واحد؟ — فيديو أفقي",
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-demo-003-wide.mp4",
+      "source": "fb-log",
+      "videoId": "Hgwn1MweBmg",
+      "url": "https://www.youtube.com/watch?v=Hgwn1MweBmg",
+      "kind": "video",
+      "fbPermalink": "https://www.facebook.com/reel/2795810414194668",
+      "publishedAt": "2026-12-20T17:15:02.207Z"
     }
   ]
 }

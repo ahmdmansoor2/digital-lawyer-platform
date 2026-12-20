@@ -5187,6 +5187,26 @@
       "duration": "1د 3ث",
       "size": 24006141,
       "publishedAt": "2026-12-20T12:00:49.531Z"
+    },
+    {
+      "topicId": "demo-003",
+      "title": "متى يحق لك فسخ العقد من طرف واحد؟",
+      "hashtags": [
+        "#قانون",
+        "#محكمة",
+        "#محامي",
+        "#القانون_المصري",
+        "#قضايا",
+        "#قانون مدني",
+        "#فسخ العقد",
+        "#إخلال"
+      ],
+      "videoPath": "/home/runner/work/digital-lawyer-platform/digital-lawyer-platform/scripts/facebook-publisher/output/fb-demo-003.mp4",
+      "videoId": "2795810414194668",
+      "permalink": "https://www.facebook.com/reel/2795810414194668",
+      "duration": "58ث",
+      "size": 23045285,
+      "publishedAt": "2026-12-20T17:14:29.054Z"
     }
   ]
 }
