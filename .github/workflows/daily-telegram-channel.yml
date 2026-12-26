@@ -42,6 +42,10 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_PUBLIC_CHANNEL_ID: '@MohamiDigital'
         run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ]; then
+            echo "❌ TELEGRAM_BOT_TOKEN غير موجود في GitHub Actions Secrets"
+            exit 1
+          fi
           MODE="${{ github.event.inputs.mode }}"
           if [ -n "$MODE" ] && [ "$MODE" != "auto" ]; then
             node scripts/blog-publisher/telegram-channel-publisher.cjs --mode="$MODE"

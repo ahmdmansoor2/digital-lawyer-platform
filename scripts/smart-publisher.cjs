@@ -204,26 +204,33 @@ async function downloadFile(url, dest, timeoutMs = 20000) {
   return buf.length;
 }
 
-// استدعاء Gemini مع إعادة المحاولة التلقائية والتناوب بين النماذج الحديثة
+// استدعاء Gemini مع إعادة المحاولة التلقائية ومهلة صارمة لمنع تعليق GitHub Actions
 async function generateContentWithRetry(prompt, config = {}, modelIndex = 0, attempt = 0) {
-  const models = ['gemini-flash-lite-latest', 'gemini-3.5-flash', 'gemini-flash-latest'];
+  const models = ['gemini-3-flash-preview', 'gemini-3.1-flash-lite', 'gemini-flash-lite-latest', 'gemini-flash-latest'];
   const modelName = models[modelIndex % models.length];
   const MAX_ATTEMPTS = 6;
+  const CALL_TIMEOUT_MS = 90000;
 
   try {
-    const result = await ai.models.generateContent({
-      model: modelName,
-      contents: [{ role: 'user', parts: [{ text: prompt }] }],
-      config
-    });
+    const result = await Promise.race([
+      ai.models.generateContent({
+        model: modelName,
+        contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        config
+      }),
+      new Promise((_, reject) =>
+        setTimeout(() => reject(new Error(`Timeout after ${CALL_TIMEOUT_MS / 1000}s on ${modelName}`)), CALL_TIMEOUT_MS)
+      )
+    ]);
     return result;
   } catch (err) {
     const msg = err.message || '';
+    const isTimeout = msg.includes('Timeout after');
     const isRateLimit = err.status === 429 || msg.includes('429') || msg.includes('Quota');
-    const isUnavailable = err.status === 503 || err.status >= 500 || msg.includes('503') || msg.includes('UNAVAILABLE') || msg.includes('high demand') || msg.includes('NOT_FOUND') || msg.includes('404');
+    const isUnavailable = isTimeout || err.status === 503 || err.status >= 500 || msg.includes('503') || msg.includes('UNAVAILABLE') || msg.includes('high demand') || msg.includes('NOT_FOUND') || msg.includes('404');
     if ((isRateLimit || isUnavailable) && attempt < MAX_ATTEMPTS) {
       const waitMs = isRateLimit ? 10000 : 3000;
-      log(`⚠️ Gemini (${modelName}) [${err.status || 'error'}] — تجربة النموذج التالي بعد ${waitMs / 1000} ثانية (محاولة ${attempt + 1}/${MAX_ATTEMPTS})...`);
+      log(`⚠️ Gemini (${modelName}) [${err.status || (isTimeout ? 'TIMEOUT' : 'error')}] — تجربة النموذج التالي بعد ${waitMs / 1000} ثانية (محاولة ${attempt + 1}/${MAX_ATTEMPTS})...`);
       await sleep(waitMs);
       return generateContentWithRetry(prompt, config, modelIndex + 1, attempt + 1);
     }
@@ -916,7 +923,7 @@ async function main() {
       title: topic.title, date: today, slug: topic.slug,
       url: articleUrl, image: imageUrl,
       tags: [topic.tag], words: wordCount,
-      model: 'gemini-3.6-flash'
+      model: 'gemini-3-flash-preview'
     });
   }
   writeJson(LOG_FILE, publishedLog);

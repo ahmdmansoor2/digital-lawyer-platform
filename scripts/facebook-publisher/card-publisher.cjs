@@ -168,10 +168,9 @@ function pickTopTrend(opts) {
 // ─── توليد محتوى البطاقة عبر Gemini ───────────────────────────────────────
 async function generateCardContent(topic, retryIdx = 0) {
   const models = [
-    'gemini-flash-lite-latest',
-    'gemini-3.6-flash',
-    'gemini-3.7-flash',
+    'gemini-3-flash-preview',
     'gemini-3.1-flash-lite',
+    'gemini-flash-lite-latest',
     'gemini-flash-latest'
   ];
   const model = models[retryIdx % models.length];
