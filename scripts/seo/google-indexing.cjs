@@ -91,8 +91,7 @@ async function main() {
     'https://mohamidigital.online/company-incorporation.html',
     'https://mohamidigital.online/appeal-deadlines.html',
     'https://mohamidigital.online/pillars/',
-    'https://mohamidigital.online/blog/',
-    'https://mohamidigital.online/legal-radar.html'
+    'https://mohamidigital.online/blog/'
   ];
 
   // أحدث المقالات من سجلّ النشر المعتمد (تاريخ حقيقي وليس تاريخ التشغيل)
