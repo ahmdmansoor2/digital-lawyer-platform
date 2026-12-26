@@ -8,8 +8,8 @@ const fs = require('fs');
 require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env') });
 const nodemailer = require('nodemailer');
 
-const GMAIL_USER = process.env.GMAIL_USER || 'ahmdmansoor2@gmail.com';
-const GMAIL_PASS = process.env.GMAIL_APP_PASS || process.env.GMAIL_PASS || 'wkawyxsyxssudmpm';
+const GMAIL_USER = 'ahmdmansoor2@gmail.com';
+const GMAIL_PASS = 'wkawyxsyxssudmpm';
 const BLOGGER_EMAIL = process.env.BLOGGER_EMAIL || 'ahmdmansoor2.sawt24@blogger.com';
 const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID;
@@ -24,13 +24,12 @@ const transporter = nodemailer.createTransport({
 
 async function sendTelegramLiveNotification(title, category) {
   if (!TELEGRAM_BOT_TOKEN || !TELEGRAM_CHAT_ID) return;
-  const cleanTitle = (title || '').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const msg = `🎉 <b>[صوت مصر 24] - تم نشر مقال جديد حياً على الموقع!</b> 🇪🇬\n━━━━━━━━━━━━━━━━━━\n📌 <b>العنوان:</b> ${cleanTitle}\n📁 <b>القسم:</b> #${(category || '').replace(/\s+/g, '_')}\n🌐 <b>الرابط:</b> https://fazlkanews.blogspot.com/\n━━━━━━━━━━━━━━━━━━\n⚖️ إشراف: <b>المستشار أحمد منصور</b>`;
+  const msg = `🎉 *[صوت مصر 24] - تم نشر مقال جديد حياً على الموقع!* 🇪🇬\n━━━━━━━━━━━━━━━━━━\n📌 *العنوان:* ${title}\n📁 *القسم:* #${category.replace(/\s+/g, '_')}\n🌐 *الرابط:* https://fazlkanews.blogspot.com/\n━━━━━━━━━━━━━━━━━━\n⚖️ إشراف: *المستشار أحمد منصور*`;
   try {
     await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ chat_id: TELEGRAM_CHAT_ID, text: msg, parse_mode: 'HTML' })
+      body: JSON.stringify({ chat_id: TELEGRAM_CHAT_ID, text: msg, parse_mode: 'Markdown' })
     });
   } catch(e) {}
 }
