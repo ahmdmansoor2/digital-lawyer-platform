@@ -803,7 +803,7 @@ async function main() {
   const publishedSlugs = new Set(publishedLog.published.map(p => p.slug));
 
   const force = process.argv.includes('--force');
-  const MAX_TODAY = 3;
+  const MAX_TODAY = 6;
   const todayPublished = publishedLog.published.filter(p => p.date === today).length;
 
   if (todayPublished >= MAX_TODAY && !force) {

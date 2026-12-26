@@ -3,7 +3,7 @@ name: 📚 الناشر المستمر — المراجع القانونية ا�
 on:
   schedule:
     # يومياً الساعة 11:00 صباحاً (توقيت القاهرة 08:00 UTC)
-    - cron: '0 8 * * *'
+    - cron: '0 8,16 * * *'
   workflow_dispatch:
 
 permissions:
