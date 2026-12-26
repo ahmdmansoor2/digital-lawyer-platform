@@ -5,7 +5,7 @@
  */
 'use strict';
 
-const VERSION = 'mohami-v28-mobile-header-2row-20261202';
+const VERSION = 'mohami-v29-qr-seo-20261226';
 const SHELL_CACHE = VERSION + '-shell';
 const RUNTIME_CACHE = VERSION + '-runtime';
 

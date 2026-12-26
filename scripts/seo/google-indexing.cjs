@@ -76,9 +76,20 @@ async function main() {
   // الصفحات المحورية — تُرسل ما دامت لم تُرسل خلال 24 ساعة
   const priorityUrls = [
     'https://mohamidigital.online/',
-    'https://mohamidigital.online/download.html',
+    'https://mohamidigital.online/contract-generator.html',
+    'https://mohamidigital.online/courts-session-rolls.html',
     'https://mohamidigital.online/legal-calculators.html',
+    'https://mohamidigital.online/courts-directory.html',
+    'https://mohamidigital.online/court-precedents.html',
+    'https://mohamidigital.online/legal-library.html',
     'https://mohamidigital.online/legal-forms.html',
+    'https://mohamidigital.online/download.html',
+    'https://mohamidigital.online/calculate-alimony.html',
+    'https://mohamidigital.online/calculate-inheritance.html',
+    'https://mohamidigital.online/calculate-end-of-service.html',
+    'https://mohamidigital.online/real-estate-registration-fees.html',
+    'https://mohamidigital.online/company-incorporation.html',
+    'https://mohamidigital.online/appeal-deadlines.html',
     'https://mohamidigital.online/pillars/',
     'https://mohamidigital.online/blog/',
     'https://mohamidigital.online/legal-radar.html'
