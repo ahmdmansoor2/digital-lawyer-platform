@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T22:39:02.745Z",
+  "generatedAt": "2026-12-26T12:42:41.453Z",
   "status": "error",
   "blogArticles": 405,
   "fbPosts": 0,
   "reels": 0,
-  "ghRuns": 19,
+  "ghRuns": 20,
   "checks": [
     {
       "name": "site_root",
@@ -64,8 +64,8 @@
     {
       "name": "radar_archive",
       "label": "رصد المحامي: سلامة واكتمال الأرشيف التراكمي",
-      "status": "ok",
-      "findings": 0
+      "status": "error",
+      "findings": 1
     }
   ]
 }
