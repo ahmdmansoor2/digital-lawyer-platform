@@ -5,7 +5,7 @@
  */
 'use strict';
 
-const VERSION = 'mohami-v31-dakahlia-rolls-20261226';
+const VERSION = 'mohami-v32-remove-third-party-20261226';
 const SHELL_CACHE = VERSION + '-shell';
 const RUNTIME_CACHE = VERSION + '-runtime';
 
